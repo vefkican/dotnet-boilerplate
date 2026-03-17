@@ -1,0 +1,6 @@
+@boilerplate.API_HostAddress = http://localhost:5279
+
+GET {{boilerplate.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

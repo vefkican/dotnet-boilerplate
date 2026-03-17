@@ -1,0 +1,22 @@
+# Build
+**/bin/
+**/obj/
+
+# VS
+.vs/
+*.user
+
+# Environment
+.env
+appsettings.Development.json
+
+# Logs
+*.log
+logs/
+
+# Docker
+.dockerignore
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/boilerplate.API/boilerplate.API.csproj" />
+    <Project Path="src/boilerplate.Core/boilerplate.Core.csproj" />
+    <Project Path="src/boilerplate.Infrastructure/boilerplate.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/boilerplate.Tests/boilerplate.Tests.csproj" />
+  </Folder>
+</Solution>
